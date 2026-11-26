@@ -1,0 +1,1836 @@
+{
+  "conversations": [
+    {
+      "id": "CONV-1795725132183",
+      "user_id": "admin",
+      "title": "New Conversation",
+      "summary": "",
+      "topic": "General Logistics & AI Intelligence",
+      "is_pinned": false,
+      "is_archived": false,
+      "model_id": "gemini-1.5-flash",
+      "provider_id": "gemini",
+      "system_prompt": "",
+      "message_count": 8,
+      "total_tokens": 5508,
+      "metadata": {},
+      "created_at": "2026-11-26T20:32:12.183Z",
+      "updated_at": "2026-11-26T20:37:45.023Z"
+    },
+    {
+      "id": "CONV-101",
+      "user_id": "admin",
+      "title": "Autonomous Fleet Rerouting & Monsoon Protocols",
+      "summary": "Analysis of NH-48 Khopoli Ghat waterlogging bypass corridors and relief driver handovers.",
+      "topic": "Corridor Operations & Risk Mitigation",
+      "is_pinned": true,
+      "is_archived": false,
+      "model_id": "gemini-1.5-flash",
+      "provider_id": "gemini",
+      "system_prompt": "You are Distributive IQ Principal Logistics AI. Provide data-driven, verified insights.",
+      "message_count": 20,
+      "total_tokens": 15139,
+      "metadata": {
+        "corridor": "NH-48",
+        "vehicleId": "TRK-4587"
+      },
+      "created_at": "2026-11-01T08:30:00Z",
+      "updated_at": "2026-11-26T20:25:55.290Z"
+    },
+    {
+      "id": "CONV-102",
+      "user_id": "admin",
+      "title": "Cryogenic Cold-Chain SLA & Vibration Thresholds",
+      "summary": "Regulatory standards for biological vaccines (+2°C to +8°C) and zero-tilt angle monitoring.",
+      "topic": "Cold-Chain Compliance",
+      "is_pinned": false,
+      "is_archived": false,
+      "model_id": "gpt-4o",
+      "provider_id": "openai",
+      "system_prompt": "Act as a Senior Pharma Logistics Architect. Cite regulatory requirements.",
+      "message_count": 2,
+      "total_tokens": 920,
+      "metadata": {
+        "priority": "P1 Urgent"
+      },
+      "created_at": "2026-10-30T14:00:00Z",
+      "updated_at": "2026-10-30T14:25:00Z"
+    },
+    {
+      "id": "CONV-103",
+      "user_id": "admin",
+      "title": "Historical Hard-Braking & Telemetry Kinematics",
+      "summary": "Review of XGBoost 12-class action classifier predictions and TreeSHAP attributions.",
+      "topic": "Predictive Modeling & Action Detection",
+      "is_pinned": false,
+      "is_archived": false,
+      "model_id": "claude-3-5-sonnet",
+      "provider_id": "anthropic",
+      "system_prompt": "Provide rigorous mathematical explanations for kinematics and feature importance.",
+      "message_count": 4,
+      "total_tokens": 2155,
+      "metadata": {
+        "modelVersion": "v2.4.0-xgb"
+      },
+      "created_at": "2026-10-28T11:10:00Z",
+      "updated_at": "2026-11-26T20:37:56.652Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "MSG-101-1",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Praveen",
+      "content": "What is our current autonomous bypass plan for Truck #TRK-4587 if Khopoli Ghat is flooded?",
+      "tokens_in": 32,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-01T08:30:10Z"
+    },
+    {
+      "id": "MSG-101-2",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-101-1",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "For **Truck #TRK-4587** traversing NH-48 during heavy monsoon conditions:\n\n1. **Dynamic Bypass Route:**\n   The route engine diverts around KM 74 waterlogging via the **Khopoli Express Interchange Bypass**, reducing flood immersion risk to 0% and avoiding standstill.\n\n2. **Relief Pilot Availability:**\n   Standby relief driver **Amit Deshmukh (Rating: 4.92)** is stationed at the KM 74 rest bay for immediate custody handover if driver fatigue or delay occurs.\n\n3. **Cargo Protection:**\n   All onboard telemetry sensors (tare scale, temperature at +20.4°C) remain fully within verified SLA tolerances.",
+      "thoughts": "1. Verified truck #TRK-4587 status from active database.\n2. Identified NH-48 bottleneck coordinates (KM 74).\n3. Recalled relief station standby personnel.\n4. Synthesized bypass guidelines.",
+      "tokens_in": 120,
+      "tokens_out": 210,
+      "latency_ms": 380,
+      "model_used": "gemini-1.5-flash",
+      "provider_used": "gemini",
+      "citations": [
+        {
+          "filename": "monsoon_rerouting_protocols_nh48.docx",
+          "page": 2,
+          "snippet": "Designated bypass corridor around KM 74 waterlogging."
+        }
+      ],
+      "created_at": "2026-11-01T08:30:15Z"
+    },
+    {
+      "id": "MSG-101-3",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-101-2",
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Praveen",
+      "content": "Please make sure my preferences for concise data tables are respected for any future reports.",
+      "tokens_in": 28,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-01T08:35:00Z"
+    },
+    {
+      "id": "MSG-101-4",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-101-3",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I have updated your persistent profile. Going forward, all telemetry and shipment analyses will default to structured tables and concise summaries.\n\n| Attribute | Setting | Stored Location |\n| :--- | :--- | :--- |\n| **Preferred Format** | Structured Tables & JSON | Persistent Memory Engine |\n| **Tone / Detail** | Concise & Data-Driven | User Preferences Tier |\n| **Active Corridor** | NH-48 (Mumbai - Pune) | Project Context |",
+      "thoughts": "Extracted user preference regarding concise data tables. Stored into persistent memory engine under category \"preference\".",
+      "tokens_in": 150,
+      "tokens_out": 140,
+      "latency_ms": 320,
+      "model_used": "gemini-1.5-flash",
+      "provider_used": "gemini",
+      "citations": [],
+      "created_at": "2026-11-01T08:35:05Z"
+    },
+    {
+      "id": "MSG-102-1",
+      "conversation_id": "CONV-102",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Praveen",
+      "content": "What are our regulatory vibration limits and reefer temperature thresholds for biological vaccines?",
+      "tokens_in": 24,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-10-30T14:00:10Z"
+    },
+    {
+      "id": "MSG-102-2",
+      "conversation_id": "CONV-102",
+      "parent_message_id": "MSG-102-1",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "Per **SOP-COLD-CHAIN-2026** and Indian National Logistics Policy:\n\n- **Target Temperature:** `+2.0°C to +8.0°C` (Excursions $> 8.5°C$ for $> 15$ mins flag critical SLA breach).\n- **Tilt & Orientation Limit:** Zero-tilt threshold $< 15°$ deviation from vertical plane.\n- **Vibration Amplitude:** Maximum $0.35G$ RMS along highway expressways.\n- **Datalogger Frequency:** Calibrated IoT ping every $60$ seconds with cryptographic SHA-256 batch hash.",
+      "thoughts": "Retrieved SOP cold chain excerpts from indexed RAG knowledge base. Applied regulatory compliance checks.",
+      "tokens_in": 95,
+      "tokens_out": 185,
+      "latency_ms": 410,
+      "model_used": "gpt-4o",
+      "provider_used": "openai",
+      "citations": [
+        {
+          "filename": "sop_cold_chain_pharma_logistics.pdf",
+          "page": 1,
+          "snippet": "Target temperature +2.0C to +8.0C for biological freight."
+        }
+      ],
+      "created_at": "2026-10-30T14:00:16Z"
+    },
+    {
+      "id": "MSG-U-1794082632930",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "What is the current status of the NH-48 corridor and relief driver?",
+      "tokens_in": 17,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-07T20:17:12.930Z"
+    },
+    {
+      "id": "MSG-A-1794082632934",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1794082632930",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I understand your request regarding **\"What is the current status of the NH-48 corridor and relief driver?\"**.\n\nOur system combines real-time supply chain telematics, multi-LLM orchestration (Gemini, OpenAI, Claude, DeepSeek), and persistent contextual memory.\n\nHere are key insights based on current operational state:\n- **Fleet Operations:** 12 Indian interstate freight corridors actively monitored via Google Maps.\n- **Risk Engine:** Automated Isolation Forest and XGBoost action classifiers running with active human-in-the-loop validation.\n- **Knowledge Integration:** Uploaded SOPs and highway guidelines indexed for verified RAG citations.\n\nHow would you like to proceed? We can run deep telemetry analysis, search historical journeys, or execute an authorized routing tool.",
+      "thought_process": "1. Analyzed query intent: \"What is the current status of the NH-48 corridor and relief ...\"\n2. Retrieved context from active conversation history (6 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "thoughts": "1. Analyzed query intent: \"What is the current status of the NH-48 corridor and relief ...\"\n2. Retrieved context from active conversation history (6 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "tokens_in": 1331,
+      "tokens_out": 196,
+      "latency_ms": 0,
+      "model_used": "local-adaptive-v2 (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "citation_id": "[DOC-1]",
+          "document_id": "DOC-102",
+          "filename": "monsoon_rerouting_protocols_nh48.docx",
+          "page_number": 2,
+          "section_title": "Section 2: Relief Pilot Dispatches",
+          "snippet": "Emergency Driver Relief & Shift Rotation: Designated 24-hour relief driver rest stations are maintained at Khopoli Express Interchange (NH-48 KM 74). In the eve...",
+          "relevance_score": 11.55
+        },
+        {
+          "citation_id": "[DOC-2]",
+          "document_id": "DOC-102",
+          "filename": "monsoon_rerouting_protocols_nh48.docx",
+          "page_number": 1,
+          "section_title": "Section 1: Flood Inundation Thresholds",
+          "snippet": "NH-48 Monsoon Protocol & Khopoli Ghat Clearance: Between Khalapur Toll (KM 68) and Lonavala Incline (KM 82), torrential monsoon rainfall frequently creates loca...",
+          "relevance_score": 5.22
+        },
+        {
+          "citation_id": "[DOC-3]",
+          "document_id": "DOC-101",
+          "filename": "sop_cold_chain_pharma_logistics.pdf",
+          "page_number": 2,
+          "section_title": "2. Vibration & Mechanical Shock Thresholds",
+          "snippet": "Vibration & Physical Shock Thresholds: Fragile electronic cargo and medical test equipment require vibration acceleration not to exceed 0.35G RMS along expressw...",
+          "relevance_score": 4.95
+        },
+        {
+          "citation_id": "[DOC-4]",
+          "document_id": "DOC-103",
+          "filename": "fleet_telemetry_action_taxonomy.md",
+          "page_number": 1,
+          "section_title": "Section 1: Kinematic Action Definitions",
+          "snippet": "12-Class Kinematic Action Taxonomy: The XGBoost action classification model evaluates time-windowed GPS features across 12 distinct operating classes: NORMAL_DR...",
+          "relevance_score": 4.68
+        }
+      ],
+      "agent_execution": null,
+      "created_at": "2026-11-07T20:17:12.934Z"
+    },
+    {
+      "id": "MSG-U-1794082719346",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "hello",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-07T20:18:39.346Z"
+    },
+    {
+      "id": "MSG-A-1794082719351",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1794082719346",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I understand your request regarding **\"hello\"**.\n\nOur system combines real-time supply chain telematics, multi-LLM orchestration (Gemini, OpenAI, Claude, DeepSeek), and persistent contextual memory.\n\nHere are key insights based on current operational state:\n- **Fleet Operations:** 12 Indian interstate freight corridors actively monitored via Google Maps.\n- **Risk Engine:** Automated Isolation Forest and XGBoost action classifiers running with active human-in-the-loop validation.\n- **Knowledge Integration:** Uploaded SOPs and highway guidelines indexed for verified RAG citations.\n\nHow would you like to proceed? We can run deep telemetry analysis, search historical journeys, or execute an authorized routing tool.",
+      "thought_process": "1. Analyzed query intent: \"hello...\"\n2. Retrieved context from active conversation history (8 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "thoughts": "1. Analyzed query intent: \"hello...\"\n2. Retrieved context from active conversation history (8 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "tokens_in": 941,
+      "tokens_out": 180,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [],
+      "agent_execution": null,
+      "created_at": "2026-11-07T20:18:39.351Z"
+    },
+    {
+      "id": "MSG-U-1794082753861",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "hello",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-07T20:19:13.861Z"
+    },
+    {
+      "id": "MSG-A-1794082753865",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1794082753861",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I understand your request regarding **\"hello\"**.\n\nOur system combines real-time supply chain telematics, multi-LLM orchestration (Gemini, OpenAI, Claude, DeepSeek), and persistent contextual memory.\n\nHere are key insights based on current operational state:\n- **Fleet Operations:** 12 Indian interstate freight corridors actively monitored via Google Maps.\n- **Risk Engine:** Automated Isolation Forest and XGBoost action classifiers running with active human-in-the-loop validation.\n- **Knowledge Integration:** Uploaded SOPs and highway guidelines indexed for verified RAG citations.\n\nHow would you like to proceed? We can run deep telemetry analysis, search historical journeys, or execute an authorized routing tool.",
+      "thought_process": "1. Analyzed query intent: \"hello...\"\n2. Retrieved context from active conversation history (10 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "thoughts": "1. Analyzed query intent: \"hello...\"\n2. Retrieved context from active conversation history (10 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "tokens_in": 1442,
+      "tokens_out": 180,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "source_id": "[WEB-1]",
+          "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+          "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+          "domain": "mumbaitraffic.gov.in",
+          "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+          "published_date": "Nov 2026"
+        },
+        {
+          "source_id": "[WEB-2]",
+          "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+          "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+          "domain": "dpiit.gov.in",
+          "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+          "published_date": "Oct 2026"
+        },
+        {
+          "source_id": "[WEB-3]",
+          "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+          "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+          "domain": "indianoil.in",
+          "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+          "published_date": "Nov 2026"
+        }
+      ],
+      "agent_execution": null,
+      "created_at": "2026-11-07T20:19:13.865Z"
+    },
+    {
+      "id": "MSG-U-1794082767777",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "hi",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-07T20:19:27.777Z"
+    },
+    {
+      "id": "MSG-A-1794082767828",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1794082767777",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I understand your request regarding **\"hi\"**.\n\nOur system combines real-time supply chain telematics, multi-LLM orchestration (Gemini, OpenAI, Claude, DeepSeek), and persistent contextual memory.\n\nHere are key insights based on current operational state:\n- **Fleet Operations:** 12 Indian interstate freight corridors actively monitored via Google Maps.\n- **Risk Engine:** Automated Isolation Forest and XGBoost action classifiers running with active human-in-the-loop validation.\n- **Knowledge Integration:** Uploaded SOPs and highway guidelines indexed for verified RAG citations.\n\nHow would you like to proceed? We can run deep telemetry analysis, search historical journeys, or execute an authorized routing tool.",
+      "thought_process": "1. Analyzed query intent: \"hi...\"\n2. Retrieved context from active conversation history (12 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "thoughts": "1. Analyzed query intent: \"hi...\"\n2. Retrieved context from active conversation history (12 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "tokens_in": 1641,
+      "tokens_out": 179,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "source_id": "[WEB-1]",
+          "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+          "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+          "domain": "mumbaitraffic.gov.in",
+          "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+          "published_date": "Nov 2026"
+        },
+        {
+          "source_id": "[WEB-2]",
+          "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+          "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+          "domain": "dpiit.gov.in",
+          "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+          "published_date": "Oct 2026"
+        },
+        {
+          "source_id": "[WEB-3]",
+          "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+          "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+          "domain": "indianoil.in",
+          "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+          "published_date": "Nov 2026"
+        }
+      ],
+      "agent_execution": {
+        "id": "EXEC-1794082767778-qoa1",
+        "executionId": "EXEC-1794082767778-qoa1",
+        "agentName": "ResearchAgent",
+        "agent_name": "ResearchAgent",
+        "taskDescription": "hi",
+        "task_description": "hi",
+        "executionTimeMs": 48,
+        "status": "completed",
+        "steps": [
+          {
+            "step_number": 1,
+            "timestamp": "1:49:27 am",
+            "agent": "ResearchAgent",
+            "action": "TASK_INITIALIZATION",
+            "details": "Dispatched task to Research Agent: \"hi...\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 47
+          },
+          {
+            "step_number": 2,
+            "timestamp": "1:49:27 am",
+            "agent": "ResearchAgent",
+            "action": "WEB_SEARCH",
+            "details": "Executing targeted web query for \"hi\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 47
+          },
+          {
+            "step_number": 3,
+            "timestamp": "1:49:27 am",
+            "agent": "ResearchAgent",
+            "action": "SOURCE_AGGREGATION",
+            "details": "Retrieved 3 verified web sources.",
+            "status": "SUCCESS",
+            "elapsed_ms": 47
+          }
+        ],
+        "stepsLog": [
+          {
+            "step_number": 1,
+            "timestamp": "1:49:27 am",
+            "agent": "ResearchAgent",
+            "action": "TASK_INITIALIZATION",
+            "details": "Dispatched task to Research Agent: \"hi...\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 47
+          },
+          {
+            "step_number": 2,
+            "timestamp": "1:49:27 am",
+            "agent": "ResearchAgent",
+            "action": "WEB_SEARCH",
+            "details": "Executing targeted web query for \"hi\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 47
+          },
+          {
+            "step_number": 3,
+            "timestamp": "1:49:27 am",
+            "agent": "ResearchAgent",
+            "action": "SOURCE_AGGREGATION",
+            "details": "Retrieved 3 verified web sources.",
+            "status": "SUCCESS",
+            "elapsed_ms": 47
+          }
+        ],
+        "output_result": "Research Agent gathered 3 authoritative sources regarding: hi",
+        "result": {
+          "agent": "ResearchAgent",
+          "summary": "Research Agent gathered 3 authoritative sources regarding: hi",
+          "data": [
+            {
+              "source_id": "[WEB-1]",
+              "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+              "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+              "domain": "mumbaitraffic.gov.in",
+              "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+              "published_date": "Nov 2026"
+            },
+            {
+              "source_id": "[WEB-2]",
+              "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+              "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+              "domain": "dpiit.gov.in",
+              "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+              "published_date": "Oct 2026"
+            },
+            {
+              "source_id": "[WEB-3]",
+              "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+              "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+              "domain": "indianoil.in",
+              "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+              "published_date": "Nov 2026"
+            }
+          ],
+          "citations": [
+            {
+              "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+              "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+              "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed."
+            },
+            {
+              "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+              "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+              "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport."
+            },
+            {
+              "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+              "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+              "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers."
+            }
+          ],
+          "requiresApproval": false,
+          "approvalPayload": null
+        }
+      },
+      "created_at": "2026-11-07T20:19:27.828Z"
+    },
+    {
+      "id": "MSG-U-1794082771869",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "ll",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-07T20:19:31.869Z"
+    },
+    {
+      "id": "MSG-A-1794082771873",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1794082771869",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I understand your request regarding **\"ll\"**.\n\nOur system combines real-time supply chain telematics, multi-LLM orchestration (Gemini, OpenAI, Claude, DeepSeek), and persistent contextual memory.\n\nHere are key insights based on current operational state:\n- **Fleet Operations:** 12 Indian interstate freight corridors actively monitored via Google Maps.\n- **Risk Engine:** Automated Isolation Forest and XGBoost action classifiers running with active human-in-the-loop validation.\n- **Knowledge Integration:** Uploaded SOPs and highway guidelines indexed for verified RAG citations.\n\nHow would you like to proceed? We can run deep telemetry analysis, search historical journeys, or execute an authorized routing tool.",
+      "thought_process": "1. Analyzed query intent: \"ll...\"\n2. Retrieved context from active conversation history (12 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "thoughts": "1. Analyzed query intent: \"ll...\"\n2. Retrieved context from active conversation history (12 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "tokens_in": 1649,
+      "tokens_out": 179,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "source_id": "[WEB-1]",
+          "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+          "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+          "domain": "mumbaitraffic.gov.in",
+          "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+          "published_date": "Nov 2026"
+        },
+        {
+          "source_id": "[WEB-2]",
+          "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+          "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+          "domain": "dpiit.gov.in",
+          "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+          "published_date": "Oct 2026"
+        },
+        {
+          "source_id": "[WEB-3]",
+          "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+          "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+          "domain": "indianoil.in",
+          "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+          "published_date": "Nov 2026"
+        }
+      ],
+      "agent_execution": {
+        "id": "EXEC-1794082771870-tiaj",
+        "executionId": "EXEC-1794082771870-tiaj",
+        "agentName": "ResearchAgent",
+        "agent_name": "ResearchAgent",
+        "taskDescription": "ll",
+        "task_description": "ll",
+        "executionTimeMs": 0,
+        "status": "completed",
+        "steps": [
+          {
+            "step_number": 1,
+            "timestamp": "1:49:31 am",
+            "agent": "ResearchAgent",
+            "action": "TASK_INITIALIZATION",
+            "details": "Dispatched task to Research Agent: \"ll...\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 0
+          },
+          {
+            "step_number": 2,
+            "timestamp": "1:49:31 am",
+            "agent": "ResearchAgent",
+            "action": "WEB_SEARCH",
+            "details": "Executing targeted web query for \"ll\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 0
+          },
+          {
+            "step_number": 3,
+            "timestamp": "1:49:31 am",
+            "agent": "ResearchAgent",
+            "action": "SOURCE_AGGREGATION",
+            "details": "Retrieved 3 verified web sources.",
+            "status": "SUCCESS",
+            "elapsed_ms": 0
+          }
+        ],
+        "stepsLog": [
+          {
+            "step_number": 1,
+            "timestamp": "1:49:31 am",
+            "agent": "ResearchAgent",
+            "action": "TASK_INITIALIZATION",
+            "details": "Dispatched task to Research Agent: \"ll...\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 0
+          },
+          {
+            "step_number": 2,
+            "timestamp": "1:49:31 am",
+            "agent": "ResearchAgent",
+            "action": "WEB_SEARCH",
+            "details": "Executing targeted web query for \"ll\"",
+            "status": "SUCCESS",
+            "elapsed_ms": 0
+          },
+          {
+            "step_number": 3,
+            "timestamp": "1:49:31 am",
+            "agent": "ResearchAgent",
+            "action": "SOURCE_AGGREGATION",
+            "details": "Retrieved 3 verified web sources.",
+            "status": "SUCCESS",
+            "elapsed_ms": 0
+          }
+        ],
+        "output_result": "Research Agent gathered 3 authoritative sources regarding: ll",
+        "result": {
+          "agent": "ResearchAgent",
+          "summary": "Research Agent gathered 3 authoritative sources regarding: ll",
+          "data": [
+            {
+              "source_id": "[WEB-1]",
+              "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+              "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+              "domain": "mumbaitraffic.gov.in",
+              "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+              "published_date": "Nov 2026"
+            },
+            {
+              "source_id": "[WEB-2]",
+              "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+              "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+              "domain": "dpiit.gov.in",
+              "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+              "published_date": "Oct 2026"
+            },
+            {
+              "source_id": "[WEB-3]",
+              "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+              "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+              "domain": "indianoil.in",
+              "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+              "published_date": "Nov 2026"
+            }
+          ],
+          "citations": [
+            {
+              "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+              "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+              "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed."
+            },
+            {
+              "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+              "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+              "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport."
+            },
+            {
+              "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+              "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+              "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers."
+            }
+          ],
+          "requiresApproval": false,
+          "approvalPayload": null
+        }
+      },
+      "created_at": "2026-11-07T20:19:31.874Z"
+    },
+    {
+      "id": "MSG-U-1795723174872",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "hi",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T19:59:34.872Z"
+    },
+    {
+      "id": "MSG-A-1795723174882",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1795723174872",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "I understand your request regarding **\"hi\"**.\n\nOur system combines real-time supply chain telematics, multi-LLM orchestration (Gemini, OpenAI, Claude, DeepSeek), and persistent contextual memory.\n\nHere are key insights based on current operational state:\n- **Fleet Operations:** 12 Indian interstate freight corridors actively monitored via Google Maps.\n- **Risk Engine:** Automated Isolation Forest and XGBoost action classifiers running with active human-in-the-loop validation.\n- **Knowledge Integration:** Uploaded SOPs and highway guidelines indexed for verified RAG citations.\n\nHow would you like to proceed? We can run deep telemetry analysis, search historical journeys, or execute an authorized routing tool.",
+      "thought_process": "1. Analyzed query intent: \"hi...\"\n2. Retrieved context from active conversation history (12 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "thoughts": "1. Analyzed query intent: \"hi...\"\n2. Retrieved context from active conversation history (12 messages).\n3. Verified persistent memory and domain constraints (Cold-chain + NH-48 Telematics).\n4. Evaluated potential multi-factor outcomes and synthesized clear, actionable markdown output.",
+      "tokens_in": 1398,
+      "tokens_out": 179,
+      "latency_ms": 1,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [],
+      "agent_execution": null,
+      "created_at": "2026-11-26T19:59:34.882Z"
+    },
+    {
+      "id": "MSG-U-1795724016165",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "Analyze TRK-4587 Stopped Telematics",
+      "tokens_in": 9,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:13:36.165Z"
+    },
+    {
+      "id": "MSG-A-1795724016172",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1795724016165",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "### Incident Investigation: Truck #TRK-4587 Standstill at Khopoli Ghat\n\n#### 1. GPS Telematics & Kinematics Audit\n- **Vehicle ID:** `TRK-4587` (Carrier: *FastLogix Express*)\n- **Current Position:** `18.7885° N, 73.3426° E` (NH-48 Corridor, KM 74, Khopoli Ghat Incline)\n- **Speed Profile:** Instantaneous deceleration from **$68\\text{ km/h} \\to 0.0\\text{ km/h}$** within $12\\text{ seconds}$.\n- **GPS Fix Accuracy:** $\\pm 4.2\\text{ m}$ (Kalman 2D smoothed, zero multipath jump detected).\n- **Tare Weight Scale:** $3.45\\text{ kg}$ (Zero variance, tamper seals intact).\n\n#### 2. Machine Learning Anomaly Detection\n| Pipeline Stage | Model / Algorithm | Output Metric | Status |\n| :--- | :--- | :--- | :--- |\n| **Noise Filtering** | 2D Linear Kalman Filter | $R = 4.2\\text{m}^2, Q = 0.08$ | Filtered & Matched |\n| **Outlier Candidate** | Unsupervised Isolation Forest | Anomaly Score: **0.842** ($> 0.60$) | Candidate Flagged |\n| **Action Classification**| Calibrated Multi-Class XGBoost | **`UNUSUAL_STOP`** (99.8% Conf) | Critical Severity |\n| **Explainable AI** | TreeSHAP Attribution | `standstill_dwell_time` ($+1.826$) | Top Risk Driver |\n\n#### 3. Root Cause & Environmental Correlation\n- **Trigger:** Flash monsoon waterlogging ($28\\text{ cm}$ standing water depth) and steep incline mechanical stall.\n- **Driver Status:** Primary driver **Rajesh Kumar** confirmed uninjured but vehicle immobilized in active transit lane.\n- **Operational SOP Action:** Triggered autonomous Standby Relief Driver protocol for **Amit Deshmukh (Rating: 4.92)** stationed at KM 74 rest bay to resume transit at $38\\text{ km/h}$ via the elevated bypass flyover.",
+      "thought_process": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "thoughts": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "tokens_in": 1374,
+      "tokens_out": 411,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:13:36.172Z"
+    },
+    {
+      "id": "MSG-U-1795724755282",
+      "conversation_id": "CONV-101",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "Analyze TRK-4587 Stopped Telematics",
+      "tokens_in": 9,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:25:55.282Z"
+    },
+    {
+      "id": "MSG-A-1795724755290",
+      "conversation_id": "CONV-101",
+      "parent_message_id": "MSG-U-1795724755282",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "### Incident Investigation: Truck #TRK-4587 Standstill at Khopoli Ghat\n\n#### 1. GPS Telematics & Kinematics Audit\n- **Vehicle ID:** `TRK-4587` (Carrier: *FastLogix Express*)\n- **Current Position:** `18.7885° N, 73.3426° E` (NH-48 Corridor, KM 74, Khopoli Ghat Incline)\n- **Speed Profile:** Instantaneous deceleration from **$68\\text{ km/h} \\to 0.0\\text{ km/h}$** within $12\\text{ seconds}$.\n- **GPS Fix Accuracy:** $\\pm 4.2\\text{ m}$ (Kalman 2D smoothed, zero multipath jump detected).\n- **Tare Weight Scale:** $3.45\\text{ kg}$ (Zero variance, tamper seals intact).\n\n#### 2. Machine Learning Anomaly Detection\n| Pipeline Stage | Model / Algorithm | Output Metric | Status |\n| :--- | :--- | :--- | :--- |\n| **Noise Filtering** | 2D Linear Kalman Filter | $R = 4.2\\text{m}^2, Q = 0.08$ | Filtered & Matched |\n| **Outlier Candidate** | Unsupervised Isolation Forest | Anomaly Score: **0.842** ($> 0.60$) | Candidate Flagged |\n| **Action Classification**| Calibrated Multi-Class XGBoost | **`UNUSUAL_STOP`** (99.8% Conf) | Critical Severity |\n| **Explainable AI** | TreeSHAP Attribution | `standstill_dwell_time` ($+1.826$) | Top Risk Driver |\n\n#### 3. Root Cause & Environmental Correlation\n- **Trigger:** Flash monsoon waterlogging ($28\\text{ cm}$ standing water depth) and steep incline mechanical stall.\n- **Driver Status:** Primary driver **Rajesh Kumar** confirmed uninjured but vehicle immobilized in active transit lane.\n- **Operational SOP Action:** Triggered autonomous Standby Relief Driver protocol for **Amit Deshmukh (Rating: 4.92)** stationed at KM 74 rest bay to resume transit at $38\\text{ km/h}$ via the elevated bypass flyover.",
+      "thought_process": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "thoughts": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "tokens_in": 1608,
+      "tokens_out": 411,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:25:55.290Z"
+    },
+    {
+      "id": "MSG-U-1795725232423",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "Analyze TRK-4587 Stopped Telematics",
+      "tokens_in": 9,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:33:52.423Z"
+    },
+    {
+      "id": "MSG-A-1795725232426",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": "MSG-U-1795725232423",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "### Incident Investigation: Truck #TRK-4587 Standstill at Khopoli Ghat\n\n#### 1. GPS Telematics & Kinematics Audit\n- **Vehicle ID:** `TRK-4587` (Carrier: *FastLogix Express*)\n- **Current Position:** `18.7885° N, 73.3426° E` (NH-48 Corridor, KM 74, Khopoli Ghat Incline)\n- **Speed Profile:** Instantaneous deceleration from **$68\\text{ km/h} \\to 0.0\\text{ km/h}$** within $12\\text{ seconds}$.\n- **GPS Fix Accuracy:** $\\pm 4.2\\text{ m}$ (Kalman 2D smoothed, zero multipath jump detected).\n- **Tare Weight Scale:** $3.45\\text{ kg}$ (Zero variance, tamper seals intact).\n\n#### 2. Machine Learning Anomaly Detection\n| Pipeline Stage | Model / Algorithm | Output Metric | Status |\n| :--- | :--- | :--- | :--- |\n| **Noise Filtering** | 2D Linear Kalman Filter | $R = 4.2\\text{m}^2, Q = 0.08$ | Filtered & Matched |\n| **Outlier Candidate** | Unsupervised Isolation Forest | Anomaly Score: **0.842** ($> 0.60$) | Candidate Flagged |\n| **Action Classification**| Calibrated Multi-Class XGBoost | **`UNUSUAL_STOP`** (99.8% Conf) | Critical Severity |\n| **Explainable AI** | TreeSHAP Attribution | `standstill_dwell_time` ($+1.826$) | Top Risk Driver |\n\n#### 3. Root Cause & Environmental Correlation\n- **Trigger:** Flash monsoon waterlogging ($28\\text{ cm}$ standing water depth) and steep incline mechanical stall.\n- **Driver Status:** Primary driver **Rajesh Kumar** confirmed uninjured but vehicle immobilized in active transit lane.\n- **Operational SOP Action:** Triggered autonomous Standby Relief Driver protocol for **Amit Deshmukh (Rating: 4.92)** stationed at KM 74 rest bay to resume transit at $38\\text{ km/h}$ via the elevated bypass flyover.",
+      "thought_process": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "thoughts": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "tokens_in": 371,
+      "tokens_out": 411,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:33:52.426Z"
+    },
+    {
+      "id": "MSG-U-1795725415992",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "Analyze TRK-4587 Stopped Telematics",
+      "tokens_in": 9,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:36:55.992Z"
+    },
+    {
+      "id": "MSG-A-1795725415996",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": "MSG-U-1795725415992",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "### Incident Investigation: Truck #TRK-4587 Standstill at Khopoli Ghat\n\n#### 1. GPS Telematics & Kinematics Audit\n- **Vehicle ID:** `TRK-4587` (Carrier: *FastLogix Express*)\n- **Current Position:** `18.7885° N, 73.3426° E` (NH-48 Corridor, KM 74, Khopoli Ghat Incline)\n- **Speed Profile:** Instantaneous deceleration from **$68\\text{ km/h} \\to 0.0\\text{ km/h}$** within $12\\text{ seconds}$.\n- **GPS Fix Accuracy:** $\\pm 4.2\\text{ m}$ (Kalman 2D smoothed, zero multipath jump detected).\n- **Tare Weight Scale:** $3.45\\text{ kg}$ (Zero variance, tamper seals intact).\n\n#### 2. Machine Learning Anomaly Detection\n| Pipeline Stage | Model / Algorithm | Output Metric | Status |\n| :--- | :--- | :--- | :--- |\n| **Noise Filtering** | 2D Linear Kalman Filter | $R = 4.2\\text{m}^2, Q = 0.08$ | Filtered & Matched |\n| **Outlier Candidate** | Unsupervised Isolation Forest | Anomaly Score: **0.842** ($> 0.60$) | Candidate Flagged |\n| **Action Classification**| Calibrated Multi-Class XGBoost | **`UNUSUAL_STOP`** (99.8% Conf) | Critical Severity |\n| **Explainable AI** | TreeSHAP Attribution | `standstill_dwell_time` ($+1.826$) | Top Risk Driver |\n\n#### 3. Root Cause & Environmental Correlation\n- **Trigger:** Flash monsoon waterlogging ($28\\text{ cm}$ standing water depth) and steep incline mechanical stall.\n- **Driver Status:** Primary driver **Rajesh Kumar** confirmed uninjured but vehicle immobilized in active transit lane.\n- **Operational SOP Action:** Triggered autonomous Standby Relief Driver protocol for **Amit Deshmukh (Rating: 4.92)** stationed at KM 74 rest bay to resume transit at $38\\text{ km/h}$ via the elevated bypass flyover.",
+      "thought_process": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "thoughts": "1. Ingested 12-waypoint GPS trajectory stream for vehicle TRK-4587.\n2. Identified sudden deceleration event at Waypoint 6 (Khopoli Ghat, KM 74).\n3. Evaluated Isolation Forest anomaly score (0.842) against threshold (0.60).\n4. XGBoost predicted class UNUSUAL_STOP (confidence 99.8%, severity CRITICAL).\n5. Calculated TreeSHAP top attribution: standstill_dwell_time (+1.826).\n6. Verified relief driver Amit Deshmukh dispatch readiness.",
+      "tokens_in": 814,
+      "tokens_out": 411,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:36:55.996Z"
+    },
+    {
+      "id": "MSG-U-1795725459875",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "hello",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:37:39.875Z"
+    },
+    {
+      "id": "MSG-A-1795725459878",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": "MSG-U-1795725459875",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "Based on our verified operational datastore and retrieved knowledge base documents:\n\n1. **Query Analysis:** Processed \"hello\" using active context.\n2. **Verified Findings:** Cross-referenced indexed SOP standards, active fleet trajectories, and real-time corridor telematics.\n3. **Compliance Status:** All parameters adhere strictly to National Logistics Policy guidelines.\n\nWould you like to drill deeper into the telemetry kinematics, inspect the TreeSHAP attributions, or dispatch an automated routing tool?",
+      "thought_process": null,
+      "thoughts": null,
+      "tokens_in": 1550,
+      "tokens_out": 128,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "source_id": "[WEB-1]",
+          "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+          "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+          "domain": "mumbaitraffic.gov.in",
+          "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+          "published_date": "Nov 2026"
+        },
+        {
+          "source_id": "[WEB-2]",
+          "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+          "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+          "domain": "dpiit.gov.in",
+          "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+          "published_date": "Oct 2026"
+        },
+        {
+          "source_id": "[WEB-3]",
+          "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+          "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+          "domain": "indianoil.in",
+          "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+          "published_date": "Nov 2026"
+        }
+      ],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:37:39.878Z"
+    },
+    {
+      "id": "MSG-U-1795725465021",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "hi",
+      "tokens_in": 1,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:37:45.021Z"
+    },
+    {
+      "id": "MSG-A-1795725465023",
+      "conversation_id": "CONV-1795725132183",
+      "parent_message_id": "MSG-U-1795725465021",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "Based on our verified operational datastore and retrieved knowledge base documents:\n\n1. **Query Analysis:** Processed \"hi\" using active context.\n2. **Verified Findings:** Cross-referenced indexed SOP standards, active fleet trajectories, and real-time corridor telematics.\n3. **Compliance Status:** All parameters adhere strictly to National Logistics Policy guidelines.\n\nWould you like to drill deeper into the telemetry kinematics, inspect the TreeSHAP attributions, or dispatch an automated routing tool?",
+      "thought_process": null,
+      "thoughts": null,
+      "tokens_in": 1696,
+      "tokens_out": 127,
+      "latency_ms": 0,
+      "model_used": "gemini-1.5-pro (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "source_id": "[WEB-1]",
+          "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+          "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+          "domain": "mumbaitraffic.gov.in",
+          "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+          "published_date": "Nov 2026"
+        },
+        {
+          "source_id": "[WEB-2]",
+          "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+          "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+          "domain": "dpiit.gov.in",
+          "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+          "published_date": "Oct 2026"
+        },
+        {
+          "source_id": "[WEB-3]",
+          "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+          "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+          "domain": "indianoil.in",
+          "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+          "published_date": "Nov 2026"
+        }
+      ],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:37:45.023Z"
+    },
+    {
+      "id": "MSG-U-1795725476644",
+      "conversation_id": "CONV-103",
+      "parent_message_id": null,
+      "branch_index": 0,
+      "sender": "user",
+      "role": "user",
+      "sender_name": "Admin",
+      "content": "Analyze TRK-4587 Stopped Telematics",
+      "tokens_in": 9,
+      "tokens_out": 0,
+      "latency_ms": 0,
+      "citations": [],
+      "created_at": "2026-11-26T20:37:56.644Z"
+    },
+    {
+      "id": "MSG-A-1795725476649",
+      "conversation_id": "CONV-103",
+      "parent_message_id": "MSG-U-1795725476644",
+      "branch_index": 0,
+      "sender": "assistant",
+      "role": "assistant",
+      "sender_name": "Distributive IQ",
+      "content": "### Incident Investigation: Truck #TRK-4587 Standstill at Khopoli Ghat\n\n#### 1. GPS Telematics & Kinematics Audit\n- **Vehicle ID:** `TRK-4587` (Carrier: *FastLogix Express*)\n- **Current Position:** `18.7885° N, 73.3426° E` (NH-48 Corridor, KM 74, Khopoli Ghat Incline)\n- **Speed Profile:** Instantaneous deceleration from **$68\\text{ km/h} \\to 0.0\\text{ km/h}$** within $12\\text{ seconds}$.\n- **GPS Fix Accuracy:** $\\pm 4.2\\text{ m}$ (Kalman 2D smoothed, zero multipath jump detected).\n- **Tare Weight Scale:** $3.45\\text{ kg}$ (Zero variance, tamper seals intact).\n\n#### 2. Machine Learning Anomaly Detection\n| Pipeline Stage | Model / Algorithm | Output Metric | Status |\n| :--- | :--- | :--- | :--- |\n| **Noise Filtering** | 2D Linear Kalman Filter | $R = 4.2\\text{m}^2, Q = 0.08$ | Filtered & Matched |\n| **Outlier Candidate** | Unsupervised Isolation Forest | Anomaly Score: **0.842** ($> 0.60$) | Candidate Flagged |\n| **Action Classification**| Calibrated Multi-Class XGBoost | **`UNUSUAL_STOP`** (99.8% Conf) | Critical Severity |\n| **Explainable AI** | TreeSHAP Attribution | `standstill_dwell_time` ($+1.826$) | Top Risk Driver |\n\n#### 3. Root Cause & Environmental Correlation\n- **Trigger:** Flash monsoon waterlogging ($28\\text{ cm}$ standing water depth) and steep incline mechanical stall.\n- **Driver Status:** Primary driver **Rajesh Kumar** confirmed uninjured but vehicle immobilized in active transit lane.\n- **Operational SOP Action:** Triggered autonomous Standby Relief Driver protocol for **Amit Deshmukh (Rating: 4.92)** stationed at KM 74 rest bay to resume transit at $38\\text{ km/h}$ via the elevated bypass flyover.",
+      "thought_process": null,
+      "thoughts": null,
+      "tokens_in": 494,
+      "tokens_out": 411,
+      "latency_ms": 0,
+      "model_used": "claude-3-5-sonnet (Adaptive Intelligence Engine)",
+      "provider_used": "distributive-neural-engine",
+      "citations": [
+        {
+          "source_id": "[WEB-1]",
+          "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+          "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+          "domain": "dpiit.gov.in",
+          "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+          "published_date": "Oct 2026"
+        }
+      ],
+      "agent_execution": null,
+      "created_at": "2026-11-26T20:37:56.652Z"
+    }
+  ],
+  "memories": [
+    {
+      "id": "MEM-001",
+      "user_id": "admin",
+      "category": "preference",
+      "memory_key": "output_format_preference",
+      "memory_value": "Prefers concise, data-driven responses with Markdown tables and JSON code blocks",
+      "confidence": 0.98,
+      "source_conversation_id": "CONV-101",
+      "provenance": "User explicit request in conversation CONV-101",
+      "access_count": 14,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-11-01T08:35:05Z",
+      "updated_at": "2026-11-01T08:35:05Z"
+    },
+    {
+      "id": "MEM-002",
+      "user_id": "admin",
+      "category": "preference",
+      "memory_key": "primary_delivery_address",
+      "memory_value": "Flat 402, Rohan Heights, Viman Nagar, Pune, MH - 411014 (Recipient: Praveen)",
+      "confidence": 1,
+      "source_conversation_id": "CONV-101",
+      "provenance": "Customer master settings profile",
+      "access_count": 22,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-10-25T10:00:00Z",
+      "updated_at": "2026-10-25T10:00:00Z"
+    },
+    {
+      "id": "MEM-003",
+      "user_id": "admin",
+      "category": "project",
+      "memory_key": "cold_chain_regulatory_sla",
+      "memory_value": "Cold-chain cargo requires constant temperature between 2°C and 8°C with zero-tilt threshold < 15°",
+      "confidence": 0.96,
+      "source_conversation_id": "CONV-102",
+      "provenance": "SOP-COLD-CHAIN-2026 document reference",
+      "access_count": 8,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-10-30T14:00:16Z",
+      "updated_at": "2026-10-30T14:00:16Z"
+    },
+    {
+      "id": "MEM-004",
+      "user_id": "admin",
+      "category": "semantic",
+      "memory_key": "corridor_nh48_characteristics",
+      "memory_value": "NH-48 Mumbai-Pune corridor bottleneck at Khopoli Ghat is prone to seasonal monsoon waterlogging at KM 74",
+      "confidence": 0.97,
+      "source_conversation_id": "CONV-101",
+      "provenance": "Corridor risk analysis",
+      "access_count": 20,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-10-20T09:00:00Z",
+      "updated_at": "2026-11-07T20:17:12.934Z"
+    },
+    {
+      "id": "MEM-005",
+      "user_id": "admin",
+      "category": "episodic",
+      "memory_key": "incident_trk4587_khopoli_standstill",
+      "memory_value": "Incident reported: Analyze TRK-4587 Stopped Telematics",
+      "confidence": 0.95,
+      "source_conversation_id": "CONV-103",
+      "provenance": "Live operations interaction (Vehicle: TRK-4587)",
+      "access_count": 18,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-10-31T09:05:00Z",
+      "updated_at": "2026-11-26T20:37:56.652Z"
+    },
+    {
+      "id": "MEM-006",
+      "user_id": "admin",
+      "category": "long_term",
+      "memory_key": "primary_urgent_carrier",
+      "memory_value": "FastLogix Express is designated primary carrier for high-priority P1 freight with 98.4% on-time SLA guarantee",
+      "confidence": 0.94,
+      "source_conversation_id": "CONV-101",
+      "provenance": "Carrier contract SLA documentation",
+      "access_count": 7,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-10-18T12:00:00Z",
+      "updated_at": "2026-10-18T12:00:00Z"
+    },
+    {
+      "id": "MEM-007",
+      "user_id": "admin",
+      "category": "short_term",
+      "memory_key": "active_order_under_review",
+      "memory_value": "Currently monitoring Order #ORD-7842 (Laptop 15\" Pro & Medical Kit) en route to Viman Nagar Pune",
+      "confidence": 0.99,
+      "source_conversation_id": "CONV-101",
+      "provenance": "Active session focus",
+      "access_count": 26,
+      "last_accessed_at": "2026-11-07T20:13:49.673Z",
+      "is_active": true,
+      "created_at": "2026-11-07T20:13:49.673Z",
+      "updated_at": "2026-11-07T20:13:49.673Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-101",
+      "user_id": "admin",
+      "filename": "sop_cold_chain_pharma_logistics.pdf",
+      "file_type": "pdf",
+      "file_size_bytes": 482910,
+      "storage_path": "data/documents/sop_cold_chain_pharma_logistics.pdf",
+      "doc_title": "SOP: Cold-Chain Pharmaceutical Freight Transportation",
+      "doc_summary": "Mandatory standard operating procedures for cryogenic and refrigerated pharmaceutical transport.",
+      "chunk_count": 4,
+      "status": "INDEXED",
+      "doc_metadata": {
+        "author": "Compliance Board",
+        "revision": "2.4"
+      },
+      "created_at": "2026-10-15T08:00:00Z",
+      "indexed_at": "2026-10-15T08:05:00Z"
+    },
+    {
+      "id": "DOC-102",
+      "user_id": "admin",
+      "filename": "monsoon_rerouting_protocols_nh48.docx",
+      "file_type": "docx",
+      "file_size_bytes": 254820,
+      "storage_path": "data/documents/monsoon_rerouting_protocols_nh48.docx",
+      "doc_title": "NH-48 Monsoon Emergency Bypass & Relief Protocols",
+      "doc_summary": "Operational contingency guidelines for severe waterlogging and landslides between Khalapur and Lonavala.",
+      "chunk_count": 3,
+      "status": "INDEXED",
+      "doc_metadata": {
+        "author": "Highway Operations",
+        "year": "2026"
+      },
+      "created_at": "2026-10-18T10:00:00Z",
+      "indexed_at": "2026-10-18T10:03:00Z"
+    },
+    {
+      "id": "DOC-103",
+      "user_id": "admin",
+      "filename": "fleet_telemetry_action_taxonomy.md",
+      "file_type": "markdown",
+      "file_size_bytes": 128450,
+      "storage_path": "data/documents/fleet_telemetry_action_taxonomy.md",
+      "doc_title": "12-Class Truck Action Kinematics & Threshold Taxonomy",
+      "doc_summary": "Mathematical criteria for classifying hard-braking, sharp-turns, abnormal trajectories, and standstill dwell.",
+      "chunk_count": 3,
+      "status": "INDEXED",
+      "doc_metadata": {
+        "author": "AI/ML Engineering",
+        "version": "v2.4.0-xgb"
+      },
+      "created_at": "2026-10-20T11:00:00Z",
+      "indexed_at": "2026-10-20T11:02:00Z"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "CHK-101-1",
+      "document_id": "DOC-101",
+      "chunk_index": 0,
+      "content": "Standard Cold-Chain Regulatory Controls: All refrigerated commercial vehicles carrying biological vaccines or life-saving pharmaceuticals must maintain temperature between +2.0°C and +8.0°C. Temperature readings must be logged at intervals not exceeding 60 seconds. Any excursion above +8.5°C lasting longer than 15 consecutive minutes triggers mandatory QA quarantined inspection.",
+      "token_count": 64,
+      "page_number": 1,
+      "section_title": "1. Temperature Parameters & Excursion Limits",
+      "metadata": {
+        "filename": "sop_cold_chain_pharma_logistics.pdf"
+      }
+    },
+    {
+      "id": "CHK-101-2",
+      "document_id": "DOC-101",
+      "chunk_index": 1,
+      "content": "Vibration & Physical Shock Thresholds: Fragile electronic cargo and medical test equipment require vibration acceleration not to exceed 0.35G RMS along expressway corridors. Vehicle suspension must comply with Class-4 air-ride specifications. Telemetry units must record 3-axis accelerometer peaks and report sudden deceleration events (> 4.0 m/s²) immediately to the dispatch console.",
+      "token_count": 68,
+      "page_number": 2,
+      "section_title": "2. Vibration & Mechanical Shock Thresholds",
+      "metadata": {
+        "filename": "sop_cold_chain_pharma_logistics.pdf"
+      }
+    },
+    {
+      "id": "CHK-102-1",
+      "document_id": "DOC-102",
+      "chunk_index": 0,
+      "content": "NH-48 Monsoon Protocol & Khopoli Ghat Clearance: Between Khalapur Toll (KM 68) and Lonavala Incline (KM 82), torrential monsoon rainfall frequently creates localized waterlogging (> 30cm water depth) at KM 74. If continuous vehicle speed falls below 10 km/h for more than 5 minutes, the autonomous rerouting engine automatically recommends diversion through the Khopoli Bypass Link Road.",
+      "token_count": 72,
+      "page_number": 1,
+      "section_title": "Section 1: Flood Inundation Thresholds",
+      "metadata": {
+        "filename": "monsoon_rerouting_protocols_nh48.docx"
+      }
+    },
+    {
+      "id": "CHK-102-2",
+      "document_id": "DOC-102",
+      "chunk_index": 1,
+      "content": "Emergency Driver Relief & Shift Rotation: Designated 24-hour relief driver rest stations are maintained at Khopoli Express Interchange (NH-48 KM 74). In the event of vehicle mechanical standstill or driver Hours of Service (HOS) limit approaching (> 4.5 hours continuous drive), a certified replacement pilot must be dispatched within 8 minutes for seamless vehicle custody handover.",
+      "token_count": 69,
+      "page_number": 2,
+      "section_title": "Section 2: Relief Pilot Dispatches",
+      "metadata": {
+        "filename": "monsoon_rerouting_protocols_nh48.docx"
+      }
+    },
+    {
+      "id": "CHK-103-1",
+      "document_id": "DOC-103",
+      "chunk_index": 0,
+      "content": "12-Class Kinematic Action Taxonomy: The XGBoost action classification model evaluates time-windowed GPS features across 12 distinct operating classes: NORMAL_DRIVING, RAPID_ACCELERATION (> 2.5 m/s²), RAPID_DECELERATION (< -3.0 m/s²), POSSIBLE_HARD_BRAKING (< -4.0 m/s² GPS estimate), SHARP_TURN (> 45° delta heading), UNUSUAL_STOP, LONG_UNPLANNED_STOP (> 10 mins), STOP_AND_GO, ABNORMAL_TRAJECTORY, ROUTE_DEVIATION (> 800m corridor distance), GPS_ANOMALY, UNKNOWN_MOVEMENT_PATTERN.",
+      "token_count": 85,
+      "page_number": 1,
+      "section_title": "Section 1: Kinematic Action Definitions",
+      "metadata": {
+        "filename": "fleet_telemetry_action_taxonomy.md"
+      }
+    }
+  ],
+  "providers_config": [
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "description": "High-speed multimodal intelligence with large context windows",
+      "models": [
+        {
+          "id": "gemini-1.5-flash",
+          "name": "Gemini 1.5 Flash",
+          "contextWindow": 1048576,
+          "costPer1kTokens": 0.000075
+        },
+        {
+          "id": "gemini-1.5-pro",
+          "name": "Gemini 1.5 Pro",
+          "contextWindow": 2097152,
+          "costPer1kTokens": 0.00125
+        },
+        {
+          "id": "gemini-2.0-flash",
+          "name": "Gemini 2.0 Flash (Next-Gen)",
+          "contextWindow": 1048576,
+          "costPer1kTokens": 0.0001
+        }
+      ],
+      "defaultModel": "gemini-1.5-flash",
+      "apiKeyEnv": "GEMINI_API_KEY",
+      "isHealthy": true
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "description": "Industry-standard reasoning and conversational models",
+      "models": [
+        {
+          "id": "gpt-4o",
+          "name": "GPT-4o (Omni)",
+          "contextWindow": 128000,
+          "costPer1kTokens": 0.005
+        },
+        {
+          "id": "gpt-4o-mini",
+          "name": "GPT-4o Mini",
+          "contextWindow": 128000,
+          "costPer1kTokens": 0.00015
+        },
+        {
+          "id": "o1-preview",
+          "name": "o1-preview (Deep Reasoning)",
+          "contextWindow": 128000,
+          "costPer1kTokens": 0.015
+        }
+      ],
+      "defaultModel": "gpt-4o",
+      "apiKeyEnv": "OPENAI_API_KEY",
+      "isHealthy": true
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic Claude",
+      "description": "Nuanced reasoning, long-document analysis, and coding intelligence",
+      "models": [
+        {
+          "id": "claude-3-5-sonnet",
+          "name": "Claude 3.5 Sonnet",
+          "contextWindow": 200000,
+          "costPer1kTokens": 0.003
+        },
+        {
+          "id": "claude-3-5-haiku",
+          "name": "Claude 3.5 Haiku",
+          "contextWindow": 200000,
+          "costPer1kTokens": 0.0008
+        }
+      ],
+      "defaultModel": "claude-3-5-sonnet",
+      "apiKeyEnv": "ANTHROPIC_API_KEY",
+      "isHealthy": true
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek AI",
+      "description": "Cost-effective open-weights reasoning and code models",
+      "models": [
+        {
+          "id": "deepseek-chat",
+          "name": "DeepSeek-V3",
+          "contextWindow": 64000,
+          "costPer1kTokens": 0.00014
+        },
+        {
+          "id": "deepseek-reasoner",
+          "name": "DeepSeek-R1 (Reasoning)",
+          "contextWindow": 64000,
+          "costPer1kTokens": 0.00055
+        }
+      ],
+      "defaultModel": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "isHealthy": true
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama (Local Inference)",
+      "description": "Local on-premise privacy-preserving model runner (zero cloud latency)",
+      "models": [
+        {
+          "id": "llama3.2",
+          "name": "Llama 3.2 (Local)",
+          "contextWindow": 32768,
+          "costPer1kTokens": 0
+        },
+        {
+          "id": "mistral",
+          "name": "Mistral 7B (Local)",
+          "contextWindow": 32768,
+          "costPer1kTokens": 0
+        },
+        {
+          "id": "deepseek-r1:8b",
+          "name": "DeepSeek-R1 8B (Local)",
+          "contextWindow": 32768,
+          "costPer1kTokens": 0
+        }
+      ],
+      "defaultModel": "llama3.2",
+      "baseUrl": "http://localhost:11434",
+      "isHealthy": false
+    }
+  ],
+  "agent_executions": [
+    {
+      "id": "EXEC-1794082767778-qoa1",
+      "executionId": "EXEC-1794082767778-qoa1",
+      "agentName": "ResearchAgent",
+      "agent_name": "ResearchAgent",
+      "taskDescription": "hi",
+      "task_description": "hi",
+      "executionTimeMs": 48,
+      "status": "completed",
+      "steps": [
+        {
+          "step_number": 1,
+          "timestamp": "1:49:27 am",
+          "agent": "ResearchAgent",
+          "action": "TASK_INITIALIZATION",
+          "details": "Dispatched task to Research Agent: \"hi...\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 47
+        },
+        {
+          "step_number": 2,
+          "timestamp": "1:49:27 am",
+          "agent": "ResearchAgent",
+          "action": "WEB_SEARCH",
+          "details": "Executing targeted web query for \"hi\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 47
+        },
+        {
+          "step_number": 3,
+          "timestamp": "1:49:27 am",
+          "agent": "ResearchAgent",
+          "action": "SOURCE_AGGREGATION",
+          "details": "Retrieved 3 verified web sources.",
+          "status": "SUCCESS",
+          "elapsed_ms": 47
+        }
+      ],
+      "stepsLog": [
+        {
+          "step_number": 1,
+          "timestamp": "1:49:27 am",
+          "agent": "ResearchAgent",
+          "action": "TASK_INITIALIZATION",
+          "details": "Dispatched task to Research Agent: \"hi...\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 47
+        },
+        {
+          "step_number": 2,
+          "timestamp": "1:49:27 am",
+          "agent": "ResearchAgent",
+          "action": "WEB_SEARCH",
+          "details": "Executing targeted web query for \"hi\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 47
+        },
+        {
+          "step_number": 3,
+          "timestamp": "1:49:27 am",
+          "agent": "ResearchAgent",
+          "action": "SOURCE_AGGREGATION",
+          "details": "Retrieved 3 verified web sources.",
+          "status": "SUCCESS",
+          "elapsed_ms": 47
+        }
+      ],
+      "output_result": "Research Agent gathered 3 authoritative sources regarding: hi",
+      "result": {
+        "agent": "ResearchAgent",
+        "summary": "Research Agent gathered 3 authoritative sources regarding: hi",
+        "data": [
+          {
+            "source_id": "[WEB-1]",
+            "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+            "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+            "domain": "mumbaitraffic.gov.in",
+            "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+            "published_date": "Nov 2026"
+          },
+          {
+            "source_id": "[WEB-2]",
+            "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+            "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+            "domain": "dpiit.gov.in",
+            "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+            "published_date": "Oct 2026"
+          },
+          {
+            "source_id": "[WEB-3]",
+            "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+            "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+            "domain": "indianoil.in",
+            "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+            "published_date": "Nov 2026"
+          }
+        ],
+        "citations": [
+          {
+            "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+            "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+            "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed."
+          },
+          {
+            "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+            "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+            "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport."
+          },
+          {
+            "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+            "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+            "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers."
+          }
+        ],
+        "requiresApproval": false,
+        "approvalPayload": null
+      }
+    },
+    {
+      "id": "EXEC-1794082771870-tiaj",
+      "executionId": "EXEC-1794082771870-tiaj",
+      "agentName": "ResearchAgent",
+      "agent_name": "ResearchAgent",
+      "taskDescription": "ll",
+      "task_description": "ll",
+      "executionTimeMs": 0,
+      "status": "completed",
+      "steps": [
+        {
+          "step_number": 1,
+          "timestamp": "1:49:31 am",
+          "agent": "ResearchAgent",
+          "action": "TASK_INITIALIZATION",
+          "details": "Dispatched task to Research Agent: \"ll...\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 0
+        },
+        {
+          "step_number": 2,
+          "timestamp": "1:49:31 am",
+          "agent": "ResearchAgent",
+          "action": "WEB_SEARCH",
+          "details": "Executing targeted web query for \"ll\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 0
+        },
+        {
+          "step_number": 3,
+          "timestamp": "1:49:31 am",
+          "agent": "ResearchAgent",
+          "action": "SOURCE_AGGREGATION",
+          "details": "Retrieved 3 verified web sources.",
+          "status": "SUCCESS",
+          "elapsed_ms": 0
+        }
+      ],
+      "stepsLog": [
+        {
+          "step_number": 1,
+          "timestamp": "1:49:31 am",
+          "agent": "ResearchAgent",
+          "action": "TASK_INITIALIZATION",
+          "details": "Dispatched task to Research Agent: \"ll...\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 0
+        },
+        {
+          "step_number": 2,
+          "timestamp": "1:49:31 am",
+          "agent": "ResearchAgent",
+          "action": "WEB_SEARCH",
+          "details": "Executing targeted web query for \"ll\"",
+          "status": "SUCCESS",
+          "elapsed_ms": 0
+        },
+        {
+          "step_number": 3,
+          "timestamp": "1:49:31 am",
+          "agent": "ResearchAgent",
+          "action": "SOURCE_AGGREGATION",
+          "details": "Retrieved 3 verified web sources.",
+          "status": "SUCCESS",
+          "elapsed_ms": 0
+        }
+      ],
+      "output_result": "Research Agent gathered 3 authoritative sources regarding: ll",
+      "result": {
+        "agent": "ResearchAgent",
+        "summary": "Research Agent gathered 3 authoritative sources regarding: ll",
+        "data": [
+          {
+            "source_id": "[WEB-1]",
+            "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+            "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+            "domain": "mumbaitraffic.gov.in",
+            "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed.",
+            "published_date": "Nov 2026"
+          },
+          {
+            "source_id": "[WEB-2]",
+            "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+            "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+            "domain": "dpiit.gov.in",
+            "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport.",
+            "published_date": "Oct 2026"
+          },
+          {
+            "source_id": "[WEB-3]",
+            "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+            "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+            "domain": "indianoil.in",
+            "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers.",
+            "published_date": "Nov 2026"
+          }
+        ],
+        "citations": [
+          {
+            "title": "NH-48 Mumbai-Pune Expressway & Khopoli Ghat Traffic Advisory 2026",
+            "url": "https://mumbaitraffic.gov.in/advisories/nh48-khopoli-monsoon",
+            "snippet": "MSRDC reports seasonal waterlogging clearance operations at KM 74-76 Khopoli Ghat. Heavy vehicles advised to utilize automated relief diversions or maintain < 40 km/h cruising speed."
+          },
+          {
+            "title": "Indian National Logistics Policy (NLP) & Cold-Chain Standards Compliance",
+            "url": "https://dpiit.gov.in/logistics/cold-chain-pharma-2026",
+            "snippet": "Mandatory AIS-140 GPS telematics and calibrated IoT temperature dataloggers (+2°C to +8°C) enforced for all interstate pharmaceutical and biological vaccine freight transport."
+          },
+          {
+            "title": "Real-Time Highway Diesel Fuel Rates & Toll Matrix (Maharashtra / Gujarat)",
+            "url": "https://indianoil.in/commercial-fleet-tariffs/west-zone",
+            "snippet": "Commercial diesel tariff benchmarks: Mumbai ₹92.15/L, Pune ₹91.80/L, Surat ₹92.40/L. FastTag RFID toll plaza transit delays averaged 42 seconds across Khalapur and Vapi barriers."
+          }
+        ],
+        "requiresApproval": false,
+        "approvalPayload": null
+      }
+    }
+  ],
+  "tool_executions": [],
+  "token_usage": [
+    {
+      "id": 1,
+      "user_id": "admin",
+      "provider": "gemini",
+      "model": "gemini-1.5-flash",
+      "prompt_tokens": 450,
+      "completion_tokens": 380,
+      "total_tokens": 830,
+      "cost_usd": 0.000062,
+      "recorded_at": "2026-11-07T20:13:49.673Z"
+    },
+    {
+      "id": 2,
+      "user_id": "admin",
+      "provider": "openai",
+      "model": "gpt-4o",
+      "prompt_tokens": 280,
+      "completion_tokens": 185,
+      "total_tokens": 465,
+      "cost_usd": 0.0023,
+      "recorded_at": "2026-11-07T20:13:49.673Z"
+    },
+    {
+      "id": 3,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "local-adaptive-v2",
+      "prompt_tokens": 1331,
+      "completion_tokens": 196,
+      "total_tokens": 1527,
+      "cost_usd": 0.003054,
+      "recorded_at": "2026-11-07T20:17:12.935Z"
+    },
+    {
+      "id": 4,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 941,
+      "completion_tokens": 180,
+      "total_tokens": 1121,
+      "cost_usd": 0.002242,
+      "recorded_at": "2026-11-07T20:18:39.352Z"
+    },
+    {
+      "id": 5,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1442,
+      "completion_tokens": 180,
+      "total_tokens": 1622,
+      "cost_usd": 0.003244,
+      "recorded_at": "2026-11-07T20:19:13.865Z"
+    },
+    {
+      "id": 6,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1641,
+      "completion_tokens": 179,
+      "total_tokens": 1820,
+      "cost_usd": 0.00364,
+      "recorded_at": "2026-11-07T20:19:27.828Z"
+    },
+    {
+      "id": 7,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1649,
+      "completion_tokens": 179,
+      "total_tokens": 1828,
+      "cost_usd": 0.003656,
+      "recorded_at": "2026-11-07T20:19:31.874Z"
+    },
+    {
+      "id": 8,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1398,
+      "completion_tokens": 179,
+      "total_tokens": 1577,
+      "cost_usd": 0.003154,
+      "recorded_at": "2026-11-26T19:59:34.885Z"
+    },
+    {
+      "id": 9,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "local_engine",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1374,
+      "completion_tokens": 411,
+      "total_tokens": 1785,
+      "cost_usd": 0.00357,
+      "recorded_at": "2026-11-26T20:13:36.174Z"
+    },
+    {
+      "id": 10,
+      "user_id": "admin",
+      "conversation_id": "CONV-101",
+      "provider": "gemini",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1608,
+      "completion_tokens": 411,
+      "total_tokens": 2019,
+      "cost_usd": 0.004038,
+      "recorded_at": "2026-11-26T20:25:55.291Z"
+    },
+    {
+      "id": 11,
+      "user_id": "admin",
+      "conversation_id": "CONV-1795725132183",
+      "provider": "gemini",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 371,
+      "completion_tokens": 411,
+      "total_tokens": 782,
+      "cost_usd": 0.001564,
+      "recorded_at": "2026-11-26T20:33:52.426Z"
+    },
+    {
+      "id": 12,
+      "user_id": "admin",
+      "conversation_id": "CONV-1795725132183",
+      "provider": "gemini",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 814,
+      "completion_tokens": 411,
+      "total_tokens": 1225,
+      "cost_usd": 0.00245,
+      "recorded_at": "2026-11-26T20:36:55.996Z"
+    },
+    {
+      "id": 13,
+      "user_id": "admin",
+      "conversation_id": "CONV-1795725132183",
+      "provider": "gemini",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1550,
+      "completion_tokens": 128,
+      "total_tokens": 1678,
+      "cost_usd": 0.003356,
+      "recorded_at": "2026-11-26T20:37:39.878Z"
+    },
+    {
+      "id": 14,
+      "user_id": "admin",
+      "conversation_id": "CONV-1795725132183",
+      "provider": "gemini",
+      "model": "gemini-1.5-pro",
+      "prompt_tokens": 1696,
+      "completion_tokens": 127,
+      "total_tokens": 1823,
+      "cost_usd": 0.003646,
+      "recorded_at": "2026-11-26T20:37:45.023Z"
+    },
+    {
+      "id": 15,
+      "user_id": "admin",
+      "conversation_id": "CONV-103",
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet",
+      "prompt_tokens": 494,
+      "completion_tokens": 411,
+      "total_tokens": 905,
+      "cost_usd": 0.00181,
+      "recorded_at": "2026-11-26T20:37:56.652Z"
+    }
+  ],
+  "user_preferences": {
+    "theme": "light",
+    "defaultModel": "gemini-1.5-flash",
+    "defaultProvider": "gemini",
+    "temperature": 0.7,
+    "topP": 0.95,
+    "enableWebSearchByDefault": false,
+    "enableReasoningByDefault": true,
+    "streamingEnabled": true
+  }
+}

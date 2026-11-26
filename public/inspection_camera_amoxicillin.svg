@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" fill="#090D16"/>
+  <line x1="0" y1="70" x2="640" y2="70" stroke="#1E293B" stroke-width="1"/>
+  <line x1="0" y1="140" x2="640" y2="140" stroke="#1E293B" stroke-width="1"/>
+  <line x1="0" y1="210" x2="640" y2="210" stroke="#1E293B" stroke-width="1"/>
+  <line x1="160" y1="0" x2="160" y2="280" stroke="#1E293B" stroke-width="1"/>
+  <line x1="320" y1="0" x2="320" y2="280" stroke="#1E293B" stroke-width="1"/>
+  <line x1="480" y1="0" x2="480" y2="280" stroke="#1E293B" stroke-width="1"/>
+  <radialGradient id="vignette" cx="50%" cy="50%" r="60%">
+    <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.6"/>
+  </radialGradient>
+  <rect width="640" height="280" fill="url(#vignette)"/>
+  
+      <!-- Scale platform -->
+      <rect x="180" y="70" width="280" height="130" rx="6" fill="#475569" stroke="#64748B" stroke-width="2"/>
+      <rect x="200" y="80" width="240" height="110" rx="4" fill="#334155" stroke="#475569" stroke-width="1.5"/>
+      <rect x="380" y="160" width="55" height="22" rx="3" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+      <text x="388" y="175" font-family="monospace" font-size="11" font-weight="bold" fill="#10B981">1.45kg</text>
+      <!-- Antibiotic Carton -->
+      <rect x="225" y="90" width="140" height="85" rx="4" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+      <rect x="238" y="105" width="24" height="24" rx="4" fill="#FEF3C7"/>
+      <path d="M250 110 v14 M243 117 h14" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+      <text x="270" y="120" font-family="sans-serif" font-size="10" font-weight="bold" fill="#92400E">AMOXICILLIN 625</text>
+      <text x="270" y="132" font-family="monospace" font-size="8" fill="#78350F">Clavulanic Acid • 10x10</text>
+      <!-- Blister Strip row -->
+      <rect x="238" y="145" width="114" height="18" rx="2" fill="#FDE68A" stroke="#D97706" stroke-width="1" stroke-dasharray="8 3"/>
+      <!-- Bounding box -->
+      <rect x="215" y="82" width="160" height="100" rx="6" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/>
+      <rect x="250" y="74" width="90" height="16" rx="3" fill="#D97706"/>
+      <text x="255" y="86" font-family="sans-serif" font-size="9" font-weight="bold" fill="#FFFFFF">P1 URGENT PHARMA</text>
+    
+  <path d="M 320 20 L 320 40 M 320 240 L 320 260 M 20 140 L 40 140 M 600 140 L 620 140" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="0" y="0" width="640" height="26" fill="rgba(15,23,42,0.85)"/>
+  <circle cx="16" cy="13" r="4" fill="#F59E0B"/>
+  <text x="26" y="17" font-family="monospace" font-size="10" font-weight="bold" fill="#F59E0B">● P1 URGENT FEED</text>
+  <text x="140" y="17" font-family="monospace" font-size="10" fill="#94A3B8">PUN-CAM-A2-01 • FPS: 30 • AMBIENT: 21.5°C</text>
+  <text x="520" y="17" font-family="monospace" font-size="10" fill="#F59E0B">P1 URGENT SLA: 2H</text>
+</svg>

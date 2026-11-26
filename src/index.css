@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom scrollbar for dense data tables and terminals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Pulse animation for live markers */
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.4); opacity: 0; }
+  100% { transform: scale(0.95); opacity: 0; }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+/* Holographic Lidar & Radar mapping animations */
+@keyframes radar-sweep {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes holo-ping {
+  0% { transform: scale(0.8); opacity: 0.9; }
+  70% { transform: scale(1.8); opacity: 0.15; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes reticle-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes reticle-spin-reverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes holo-scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(1000%); }
+}
+
+.animate-radar-sweep {
+  animation: radar-sweep 4s linear infinite;
+}
+
+.animate-reticle-spin {
+  animation: reticle-spin 8s linear infinite;
+}
+
+.animate-reticle-spin-reverse {
+  animation: reticle-spin-reverse 6s linear infinite;
+}
+
+.animate-holo-ping {
+  animation: holo-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.holo-map-filter {
+  filter: invert(90%) hue-rotate(175deg) contrast(140%) brightness(90%) saturate(160%);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-evidence-report, #printable-evidence-report * {
+    visibility: visible;
+  }
+  #printable-evidence-report {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background: white;
+  }
+}
+
